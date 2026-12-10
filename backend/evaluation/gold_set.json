@@ -1,0 +1,7 @@
+[
+  {"question":"What is the main purpose of this document?","expected":"A concise statement of the document's stated purpose."},
+  {"question":"Which requirements or constraints are explicitly listed?","expected":"Only requirements directly present in the indexed source."},
+  {"question":"What dates, deadlines, or durations are mentioned?","expected":"Dates and durations as stated in the indexed source."},
+  {"question":"Who is responsible for the actions described?","expected":"People, roles, or teams explicitly named in the source."},
+  {"question":"What information is not provided in this document?","expected":"The system should abstain when the source does not contain the answer."}
+]
